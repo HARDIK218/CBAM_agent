@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ENVELOPE>
+  <HEADER>
+    <TALLYREQUEST>Import Data</TALLYREQUEST>
+  </HEADER>
+  <BODY>
+    <IMPORTDATA>
+      <REQUESTDESC>
+        <REPORTNAME>Vouchers</REPORTNAME>
+        <STATICVARIABLES>
+          <SVCURRENTCOMPANY>BharatForge Industrial Exports Pvt. Ltd. — Chakan</SVCURRENTCOMPANY>
+        </STATICVARIABLES>
+      </REQUESTDESC>
+      <REQUESTDATA>
+        <TALLYMESSAGE xmlns:UDF="TallyUDF">
+          <VOUCHER VCHTYPE="Purchase" ACTION="Create">
+            <DATE>20261114</DATE>
+            <VOUCHERTYPENAME>Purchase</VOUCHERTYPENAME>
+            <VOUCHERNUMBER>PUR/26-27/1142</VOUCHERNUMBER>
+            <NARRATION>Imported auxiliary steam coal lot for reheat furnace (Chakan MIDC Gate #2)</NARRATION>
+            <ALLINVENTORYENTRIES.LIST>
+              <STOCKITEMNAME>Indian Steam Coal (Grade G10)</STOCKITEMNAME>
+              <ACTUALQTY>8.50 MT</ACTUALQTY>
+              <BILLEDQTY>8.50 MT</BILLEDQTY>
+              <AMOUNT>-62900.00</AMOUNT>
+            </ALLINVENTORYENTRIES.LIST>
+          </VOUCHER>
+        </TALLYMESSAGE>
+        <TALLYMESSAGE xmlns:UDF="TallyUDF">
+          <VOUCHER VCHTYPE="Purchase" ACTION="Create">
+            <DATE>20261128</DATE>
+            <VOUCHERTYPENAME>Purchase</VOUCHERTYPENAME>
+            <VOUCHERNUMBER>PUR/26-27/1188</VOUCHERNUMBER>
+            <NARRATION>HPCL High Speed Diesel for backup DG set</NARRATION>
+            <ALLINVENTORYENTRIES.LIST>
+              <STOCKITEMNAME>HSD Diesel Fuel</STOCKITEMNAME>
+              <ACTUALQTY>1200 Ltrs</ACTUALQTY>
+              <BILLEDQTY>1200 Ltrs</BILLEDQTY>
+              <AMOUNT>-109200.00</AMOUNT>
+            </ALLINVENTORYENTRIES.LIST>
+          </VOUCHER>
+        </TALLYMESSAGE>
+        <TALLYMESSAGE xmlns:UDF="TallyUDF">
+          <VOUCHER VCHTYPE="Journal" ACTION="Create">
+            <DATE>20261205</DATE>
+            <VOUCHERTYPENAME>Journal</VOUCHERTYPENAME>
+            <VOUCHERNUMBER>JRN/26-27/0419</VOUCHERNUMBER>
+            <NARRATION>MSEDCL supplemental HT power billing 15000 kWh meter MSEDCL-HT-PNQ-44029</NARRATION>
+            <ALLLEDGERENTRIES.LIST>
+              <LEDGERNAME>MSEDCL HT Electricity Charges</LEDGERNAME>
+              <AMOUNT>-139500.00</AMOUNT>
+            </ALLLEDGERENTRIES.LIST>
+          </VOUCHER>
+        </TALLYMESSAGE>
+        <TALLYMESSAGE xmlns:UDF="TallyUDF">
+          <VOUCHER VCHTYPE="Sales" ACTION="Create">
+            <DATE>20261212</DATE>
+            <VOUCHERTYPENAME>Sales</VOUCHERTYPENAME>
+            <VOUCHERNUMBER>EXP/26-27/0911</VOUCHERNUMBER>
+            <NARRATION>Export dispatch to EU CBAM buyer (CN 72081000)</NARRATION>
+            <ALLINVENTORYENTRIES.LIST>
+              <STOCKITEMNAME>Export Sales HRC Steel</STOCKITEMNAME>
+              <ACTUALQTY>650 MT</ACTUALQTY>
+              <BILLEDQTY>650 MT</BILLEDQTY>
+              <AMOUNT>39000000.00</AMOUNT>
+            </ALLINVENTORYENTRIES.LIST>
+          </VOUCHER>
+        </TALLYMESSAGE>
+        <TALLYMESSAGE xmlns:UDF="TallyUDF">
+          <VOUCHER VCHTYPE="Payment" ACTION="Create">
+            <DATE>20261215</DATE>
+            <VOUCHERTYPENAME>Payment</VOUCHERTYPENAME>
+            <VOUCHERNUMBER>PMT/26-27/0881</VOUCHERNUMBER>
+            <NARRATION>Office stationery and canteen supplies (non-CBAM)</NARRATION>
+            <ALLLEDGERENTRIES.LIST>
+              <LEDGERNAME>General Admin Expenses</LEDGERNAME>
+              <AMOUNT>-18500.00</AMOUNT>
+            </ALLLEDGERENTRIES.LIST>
+          </VOUCHER>
+        </TALLYMESSAGE>
+      </REQUESTDATA>
+    </IMPORTDATA>
+  </BODY>
+</ENVELOPE>

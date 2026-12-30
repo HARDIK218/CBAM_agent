@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "source": "EU ETS Auction Closing Price Reference Schedule (CBAM Certificate Pricing)",
+    "currency": "EUR",
+    "unit": "EUR/tCO2",
+    "notes": "2026 uses quarterly average EU ETS prices; 2027+ transitions to weekly auction averages per Regulation (EU) 2023/956 Art. 21 & IR (EU) 2025/2620."
+  },
+  "prices": [
+    {"period_key": "2026-Q1", "reporting_year": 2026, "cadence": "QUARTERLY", "price_eur_per_tco2": "71.50", "effective_from": "2026-01-01", "effective_to": "2026-03-31"},
+    {"period_key": "2026-Q2", "reporting_year": 2026, "cadence": "QUARTERLY", "price_eur_per_tco2": "73.20", "effective_from": "2026-04-01", "effective_to": "2026-06-30"},
+    {"period_key": "2026-Q3", "reporting_year": 2026, "cadence": "QUARTERLY", "price_eur_per_tco2": "74.10", "effective_from": "2026-07-01", "effective_to": "2026-09-30"},
+    {"period_key": "2026-Q4", "reporting_year": 2026, "cadence": "QUARTERLY", "price_eur_per_tco2": "75.00", "effective_from": "2026-10-01", "effective_to": "2026-12-31"},
+    {"period_key": "2027-W01", "reporting_year": 2027, "cadence": "WEEKLY", "price_eur_per_tco2": "76.25", "effective_from": "2027-01-04", "effective_to": "2027-01-10"},
+    {"period_key": "2027-W02", "reporting_year": 2027, "cadence": "WEEKLY", "price_eur_per_tco2": "77.10", "effective_from": "2027-01-11", "effective_to": "2027-01-17"},
+    {"period_key": "2027-W03", "reporting_year": 2027, "cadence": "WEEKLY", "price_eur_per_tco2": "76.80", "effective_from": "2027-01-18", "effective_to": "2027-01-24"},
+    {"period_key": "2027-W04", "reporting_year": 2027, "cadence": "WEEKLY", "price_eur_per_tco2": "78.40", "effective_from": "2027-01-25", "effective_to": "2027-01-31"},
+    {"period_key": "2027-W05", "reporting_year": 2027, "cadence": "WEEKLY", "price_eur_per_tco2": "79.15", "effective_from": "2027-02-01", "effective_to": "2027-02-07"},
+    {"period_key": "2027-W06", "reporting_year": 2027, "cadence": "WEEKLY", "price_eur_per_tco2": "79.80", "effective_from": "2027-02-08", "effective_to": "2027-02-14"},
+    {"period_key": "2027-W07", "reporting_year": 2027, "cadence": "WEEKLY", "price_eur_per_tco2": "80.25", "effective_from": "2027-02-15", "effective_to": "2027-02-21"},
+    {"period_key": "2027-W08", "reporting_year": 2027, "cadence": "WEEKLY", "price_eur_per_tco2": "81.40", "effective_from": "2027-02-22", "effective_to": "2027-02-28"}
+  ]
+}

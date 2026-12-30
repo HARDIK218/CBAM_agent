@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "source": "Central Electricity Authority (CEA) CO2 Baseline Database v20 (India) & IPCC 2006/2019 Guidelines",
+    "country_code": "IN",
+    "version": "2026.1.0"
+  },
+  "grid_emission_factors": [
+    {
+      "factor_code": "IN_CEA_GRID_EF",
+      "country_code": "IN",
+      "grid_region": "INDIA_NATIONAL_GRID",
+      "ef_tco2_per_mwh": "0.7160",
+      "source_ref": "CEA India CO2 Baseline Database v20 (Weighted Average Grid EF incl. RES)",
+      "effective_year": 2026
+    },
+    {
+      "factor_code": "CAPTIVE_SOLAR_PPA",
+      "country_code": "IN",
+      "grid_region": "DIRECT_LINE_PPA",
+      "ef_tco2_per_mwh": "0.0000",
+      "source_ref": "IR (EU) 2025/2620 Zero-EF Renewable PPA (Direct Physical Link / Qualifying PPA)",
+      "effective_year": 2026
+    }
+  ],
+  "fuel_and_process_factors": [
+    {
+      "fuel_code": "INDIAN_STEAM_COAL",
+      "display_name": "Indian Steam / Thermal Coal",
+      "category": "SOLID_FUEL",
+      "default_ncv_gj_per_tonne": "18.9000",
+      "ef_tco2_per_gj": "0.0961",
+      "oxidation_factor": "0.9800",
+      "density_t_per_m3": null,
+      "density_t_per_1000l": null,
+      "requires_ncv_lab_cert": true,
+      "source_ref": "IPCC 2006 Vol.2 Table 1.2 & 1.4 (Sub-bituminous / Indian Coal)"
+    },
+    {
+      "fuel_code": "IMPORTED_COKING_COAL",
+      "display_name": "Imported Coking Coal",
+      "category": "SOLID_FUEL",
+      "default_ncv_gj_per_tonne": "28.2000",
+      "ef_tco2_per_gj": "0.0946",
+      "oxidation_factor": "0.9800",
+      "density_t_per_m3": null,
+      "density_t_per_1000l": null,
+      "requires_ncv_lab_cert": true,
+      "source_ref": "IPCC 2006 Vol.2 Table 1.2 & 1.4 (Coking Coal)"
+    },
+    {
+      "fuel_code": "PET_COKE",
+      "display_name": "Petroleum Coke",
+      "category": "SOLID_FUEL",
+      "default_ncv_gj_per_tonne": "32.5000",
+      "ef_tco2_per_gj": "0.0975",
+      "oxidation_factor": "0.9900",
+      "density_t_per_m3": null,
+      "density_t_per_1000l": null,
+      "requires_ncv_lab_cert": true,
+      "source_ref": "IPCC 2006 Vol.2 Table 1.2 & 1.4 (Petroleum Coke)"
+    },
+    {
+      "fuel_code": "NATURAL_GAS",
+      "display_name": "Natural Gas",
+      "category": "GASEOUS_FUEL",
+      "default_ncv_gj_per_tonne": "48.0000",
+      "ef_tco2_per_gj": "0.0561",
+      "oxidation_factor": "0.9950",
+      "density_t_per_m3": "0.00072",
+      "density_t_per_1000l": null,
+      "requires_ncv_lab_cert": false,
+      "source_ref": "IPCC 2006 Vol.2 Table 1.2 & 1.4 (Natural Gas)"
+    },
+    {
+      "fuel_code": "FURNACE_OIL",
+      "display_name": "Furnace Oil (Heavy Fuel Oil)",
+      "category": "LIQUID_FUEL",
+      "default_ncv_gj_per_tonne": "40.4000",
+      "ef_tco2_per_gj": "0.0774",
+      "oxidation_factor": "0.9900",
+      "density_t_per_m3": "0.9500",
+      "density_t_per_1000l": "0.9500",
+      "requires_ncv_lab_cert": false,
+      "source_ref": "IPCC 2006 Vol.2 Table 1.2 & 1.4 (Residual Fuel Oil)"
+    },
+    {
+      "fuel_code": "DIESEL",
+      "display_name": "High-Speed Diesel (HSD)",
+      "category": "LIQUID_FUEL",
+      "default_ncv_gj_per_tonne": "43.0000",
+      "ef_tco2_per_gj": "0.0741",
+      "oxidation_factor": "0.9900",
+      "density_t_per_m3": "0.8400",
+      "density_t_per_1000l": "0.8400",
+      "requires_ncv_lab_cert": false,
+      "source_ref": "IPCC 2006 Vol.2 Table 1.2 & 1.4 (Gas/Diesel Oil)"
+    },
+    {
+      "fuel_code": "LIMESTONE_FLUX",
+      "display_name": "Limestone Flux (CaCO3)",
+      "category": "PROCESS_MATERIAL",
+      "default_ncv_gj_per_tonne": "0.0000",
+      "ef_tco2_per_gj": "0.0000",
+      "process_ef_tco2_per_tonne": "0.4180",
+      "oxidation_factor": "1.0000",
+      "density_t_per_m3": null,
+      "density_t_per_1000l": null,
+      "requires_ncv_lab_cert": false,
+      "source_ref": "IPCC 2006 Vol.3 Ch.4 & IR (EU) 2025/2620 (0.440 tCO2/t CaCO3 * 95% purity)"
+    },
+    {
+      "fuel_code": "GRAPHITE_ELECTRODES",
+      "display_name": "Graphite Electrodes (EAF Carbon)",
+      "category": "PROCESS_MATERIAL",
+      "default_ncv_gj_per_tonne": "0.0000",
+      "ef_tco2_per_gj": "0.0000",
+      "process_ef_tco2_per_tonne": "3.6274",
+      "oxidation_factor": "1.0000",
+      "density_t_per_m3": null,
+      "density_t_per_1000l": null,
+      "requires_ncv_lab_cert": false,
+      "source_ref": "IR (EU) 2025/2620 Section 5d (99% carbon * 3.664 CO2/C stoichiometric)"
+    }
+  ]
+}

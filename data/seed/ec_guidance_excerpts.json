@@ -1,0 +1,156 @@
+[
+  {
+    "chunk_id": "EC-REG-2023-956-ANNEX-II-STEEL-AL",
+    "citation": "Regulation (EU) 2023/956, Annex II; IR (EU) 2025/2620 Art. 7",
+    "topic": "Indirect Emissions Scope Exclusion (Iron & Steel, Aluminum)",
+    "sector": "IRON_STEEL,ALUMINUM",
+    "content": "For goods listed in Annex II of Regulation (EU) 2023/956—specifically Iron & Steel (CN Chapter 72 & 73) and Aluminum (CN Chapter 76)—only direct emissions (including direct emissions of relevant precursors) are included in the determination of specific embedded emissions for CBAM certificate surrender during the 2026+ definitive regime. Indirect emissions from electricity consumed may still be recorded for informational transparency, but must not be charged in CBAM certificate liability calculations unless the CN code is outside Annex II."
+  },
+  {
+    "chunk_id": "EC-REG-2023-956-ANNEX-I-INDIRECT-CEMENT-FERT",
+    "citation": "Regulation (EU) 2023/956, Art. 7(2) & Annex I (Cement, Fertilizers)",
+    "topic": "Indirect Emissions In-Scope for Cement and Fertilizers",
+    "sector": "CEMENT,FERTILIZER",
+    "content": "Goods not listed in Annex II, including Cement (e.g., CN 25232900) and Fertilizers (e.g., CN 31021010), are subject to both direct and indirect embedded emissions under the CBAM Definitive Regime. Grid electricity emissions must be computed using the country's grid emission factor unless qualifying zero-carbon PPA or direct physical-link criteria are satisfied and verified."
+  },
+  {
+    "chunk_id": "EC-CBAM-50T-DE-MINIMIS",
+    "citation": "CBAM Simplification Package (2025 Amendment to Regulation (EU) 2023/956, Art. 2a)",
+    "topic": "50-Tonne Mass De Minimis Exemption Rule",
+    "sector": "ALL",
+    "content": "An EU importer whose cumulative annual import mass of CBAM goods across covered sectors (Iron & Steel, Aluminum, Cement, Fertilizers) does not exceed the 50-tonne net mass threshold in a calendar year qualifies for the single mass-based de minimis exemption and is exempt from CBAM certificate surrender obligations for those shipments. Shipments below 50 tonnes must be flagged as DE_MINIMIS_EXEMPT in buyer allocation reports."
+  },
+  {
+    "chunk_id": "EC-IR-2025-2620-PRE-2026-STOCK",
+    "citation": "IR (EU) 2025/2620, Transitional / Opening Stock Rules for 2026 Precursors",
+    "topic": "2026 Pre-Existing Purchased vs Self-Produced Precursor Stock Rules",
+    "sector": "IRON_STEEL,ALUMINUM",
+    "content": "In reporting year 2026, where a complex good incorporates precursor materials produced or purchased before 1 January 2026 (pre-existing stock), the operator must distinguish between self-produced precursor stock (which may rely on documented installation historical actuals where verifiable) and purchased third-party precursor stock (which defaults to the applicable country default value without 2026 penalty escalation only if explicitly verified under the 2026 stock transition clause, otherwise triggering the standard marked-up default)."
+  },
+  {
+    "chunk_id": "EC-IR-2025-2620-PPA-CRITERIA",
+    "citation": "IR (EU) 2025/2620, Annex IV Section D.2.4 (Actual Emission Factor for Electricity)",
+    "topic": "PPA Physical-Link and Captive Renewable Electricity Criteria",
+    "sector": "ALL",
+    "content": "To claim an electricity emission factor lower than the national grid emission factor (e.g., 0.0 tCO2/MWh from solar or wind), the installation must demonstrate either: (a) a direct technical connection (captive or direct-line generation without passing through the public grid), or (b) a qualifying Power Purchase Agreement (PPA) meeting EU physical-link / hourly temporal correlation, grid-congestion clearance, and no double-counting of Renewable Energy Certificates (I-RECs/RECs). Unverified PPAs fall back to the CEA national grid emission factor."
+  },
+  {
+    "chunk_id": "EC-GUIDANCE-5D-IRON-STEEL",
+    "citation": "EC Guidance on CBAM for Non-EU Operators, Section 5d (Iron & Steel)",
+    "topic": "Iron & Steel System Boundaries (Section 5d)",
+    "sector": "IRON_STEEL",
+    "content": "Section 5d defines aggregated goods categories and system boundaries for Iron & Steel. For BF-BOF, DRI-EAF, and Scrap EAF routes, direct emissions cover combustion of coals, coke, pet coke, natural gas, and furnace oil, plus process emissions from carbonate flux decomposition (limestone/dolomite) and consumption of graphite electrodes in EAFs. Precursors (pig iron CN 72011000, DRI CN 72031000, billets CN 72071100, HRC CN 72081000) carry their embedded emissions downstream into complex goods like HRC and fasteners (CN 73181500)."
+  },
+  {
+    "chunk_id": "EC-GUIDANCE-5E-ALUMINUM",
+    "citation": "EC Guidance on CBAM for Non-EU Operators, Section 5e (Aluminum)",
+    "topic": "Aluminum System Boundaries (Section 5e)",
+    "sector": "ALUMINUM",
+    "content": "Section 5e distinguishes Primary Aluminum smelting (high anode consumption and PFC emissions) from Secondary/Recycled remelting and extrusion (CN 76042100). Pre-consumer scrap generated within the same installation is zero-emission closed-loop within mass balance, whereas purchased post-consumer aluminum scrap enters the system boundary at zero upstream embedded emissions, leaving only direct remelting fuel and alloying/flux process emissions inside the CBAM charge."
+  },
+  {
+    "chunk_id": "EC-VERIFIER-EVIDENCE-LINEAGE",
+    "citation": "IR (EU) 2025/2620 Art. 8 & CBAM Accreditation and Verification Regulation",
+    "topic": "Accredited Verifier Evidence and Audit Trail Requirements",
+    "sector": "ALL",
+    "content": "An accredited CBAM verifier must be able to trace every reported activity datum (fuel mass, NCV, electricity MWh, precursor tonnage, and saleable product mass) back to primary source records such as utility invoices, weighbridge logs, and accredited ISO/IEC 17025 laboratory NCV certificates. Immutable cryptographic hashing (SHA-256) and explicit linkage between source documents and calculation inputs preserve audit integrity."
+  },
+  {
+    "chunk_id": "EC-IR-2025-2620-DEFAULT-MARKUPS",
+    "citation": "IR (EU) 2025/2620 & IR (EU) 2026/1740 (Default Value Mark-Up Schedule)",
+    "topic": "Default Value Mark-Ups (+10% 2026, +20% 2027, +30% 2028)",
+    "sector": "ALL",
+    "content": "When actual installation or precursor emissions cannot be verified with accredited supporting evidence, EU importers must apply country-specific default values incremented by a regulatory mark-up designed to incentivize actual reporting: +10% in 2026, +20% in 2027, and +30% in 2028 and beyond (with limited exceptions for fertilizers)."
+  },
+  {
+    "chunk_id": "EC-IR-2025-2621-CBAM-FACTOR-SEFA",
+    "citation": "IR (EU) 2025/2621, Art. 4 & Annex (Free Allocation Adjustment / SEFA)",
+    "topic": "SEFA Free Allocation Adjustment and CBAM Factors (2026-2028)",
+    "sector": "ALL",
+    "content": "To mirror free allowances granted under the EU ETS, chargeable embedded emissions per tonne equal max(0, SEE_in_scope - SEFA), where SEFA = CBAM_Benchmark * CBAM_Factor. Under the statutory phase-in schedule, CBAM_Factor equals 0.975 in 2026 (2.5% phase-in), 0.950 in 2027 (5.0% phase-in), and 0.900 in 2028 (10.0% phase-in), progressively declining to 0.000 by 2034."
+  },
+  {
+    "chunk_id": "EC-GUIDANCE-PRECURSOR-ROLLUP",
+    "citation": "IR (EU) 2025/2620, Annex III Formula for Complex Goods",
+    "topic": "Precursor Embedded Emissions Rollup in Complex Goods",
+    "sector": "ALL",
+    "content": "Specific Embedded Emissions of a complex good are calculated as SEE_total = (Direct_Attr_Emissions + Sum_i(Mass_precursor_i * SEE_precursor_i)) / Net_Saleable_Output_Mass. Where one Tier-2 precursor supplier provides verified actual SEE (e.g. via UN/LOCODE installation sheet) and another fails to respond, only the missing supplier's portion is penalized with the marked-up country default value."
+  },
+  {
+    "chunk_id": "EC-GUIDANCE-MASS-BALANCE-SCRAP",
+    "citation": "EC Guidance Section 6.2 & IR (EU) 2025/2620 (Mass Balance & Scrap)",
+    "topic": "Mass Balance Closure, Saleable Scrap, and Process Loss",
+    "sector": "IRON_STEEL,ALUMINUM",
+    "content": "Total material output (net saleable CBAM good + verified saleable scrap + documented process slag/scale/oxidation loss) must reconcile against total metallic and precursor inputs within accepted metallurgical mass-balance tolerances. Unexplained mass losses above tolerance or physically impossible yields (>100% metallic recovery) trigger mandatory verifier hold."
+  },
+  {
+    "chunk_id": "EC-GUIDANCE-NCV-LAB-CERT",
+    "citation": "IR (EU) 2025/2620, Annex III Section B.3 (Fuel Characterization)",
+    "topic": "NCV Laboratory Certificates vs IPCC Defaults",
+    "sector": "ALL",
+    "content": "Solid fossil fuels with high calorific variability such as Indian thermal coal, coking coal, and pet coke require batch or quarterly Net Calorific Value (NCV) and carbon content test certificates from an accredited laboratory. Absence of an NCV certificate requires flagging the fuel line item as missing primary evidence before verifier sign-off."
+  },
+  {
+    "chunk_id": "EC-REG-2023-956-ART21-ETS-PRICE",
+    "citation": "Regulation (EU) 2023/956 Art. 21 & IR (EU) 2025/2620",
+    "topic": "CBAM Certificate Pricing (Quarterly 2026 vs Weekly 2027+)",
+    "sector": "ALL",
+    "content": "Each CBAM certificate surrendered corresponds to one metric tonne of chargeable embedded CO2e emissions. In 2026, certificate prices are determined by the quarterly average closing price of EU ETS allowances; starting in 2027, pricing shifts to the weekly average auction closing price published by the Commission."
+  },
+  {
+    "chunk_id": "EC-GUIDANCE-BUYER-ISOLATION",
+    "citation": "EC Operator's Emissions Report V1.0 Instructions (Summary_Communication)",
+    "topic": "Multi-Buyer Confidentiality and Data Isolation",
+    "sector": "ALL",
+    "content": "When an installation exports CBAM goods to multiple independent EU importers, each buyer's communication template and verifier disclosure pack must strictly isolate that buyer's shipment tonnages, CN breakdowns, and specific embedded emissions. Total plant capacity, unrelated customers' EORI numbers, and third-party shipment volumes must never be disclosed to competing buyers."
+  },
+  {
+    "chunk_id": "EC-CUSTOMS-ITCHS-TO-CN",
+    "citation": "EU Combined Nomenclature (CN) vs Indian ITC-HS 8-Digit Tariff Schedule",
+    "topic": "India ITC-HS to EU CN Code Mapping",
+    "sector": "ALL",
+    "content": "Indian export shipping bills declare 8-digit ITC-HS codes, while EU customs and CBAM registries require 8-digit EU Combined Nomenclature (CN) codes. Although the first 6 HS digits align globally under the WCO Harmonized System, digits 7 and 8 must be deterministically mapped and verified against Annex I of Regulation (EU) 2023/956."
+  },
+  {
+    "chunk_id": "EC-REG-2023-956-ART9-CARBON-PRICE",
+    "citation": "Regulation (EU) 2023/956, Art. 9 (Carbon Price Paid in Third Country)",
+    "topic": "Deduction of Carbon Price Effectively Paid in India",
+    "sector": "ALL",
+    "content": "An authorized CBAM declarant may claim a reduction in certificates surrendered corresponding to a carbon price effectively paid in the country of origin for the declared embedded emissions, net of any rebates or export compensation. Only statutory carbon pricing instruments verified by payment proof—not general energy taxes—are eligible for deduction."
+  },
+  {
+    "chunk_id": "EC-TEMPLATE-V1-OPERATOR-REPORT",
+    "citation": "EC CBAM Operator's Emissions Report Template V1.0",
+    "topic": "Workbook Structure and Summary_Communication Tab",
+    "sector": "ALL",
+    "content": "The official EC Operator's Emissions Report V1.0 organizes installation metadata (A_InstData), emission sources (B_EmInst), fuel and electricity balance (C_Emissions&Energy), production processes and precursors (D_Processes), products and SEE rollup (I_Processes&Products), and the importer-facing Summary_Communication sheet including installation UN/LOCODE."
+  },
+  {
+    "chunk_id": "EC-IR-2025-2546-MATERIALITY-5PCT",
+    "citation": "IR (EU) 2025/2546, Art. 5 (Verification Principles & Materiality Level)",
+    "topic": "5% Materiality Threshold on Total SEE and SEFA",
+    "sector": "ALL",
+    "content": "Under IR (EU) 2025/2546 Article 5, the materiality threshold for CBAM verification is 5% of total specific embedded emissions per tonne of each covered good (by CN code) and 5% of the SEFA benchmark adjustment. Materiality is NOT a tolerance band for intentional misreporting: upstream meter, NCV, and Tier-2 precursor errors propagate directly into final SEE and can trigger an unsatisfactory verification opinion."
+  },
+  {
+    "chunk_id": "EC-IR-2025-2547-MONITORING-PLAN-22",
+    "citation": "IR (EU) 2025/2547, Art. 5(6) & Annex II point A.5",
+    "topic": "Mandatory 22-Element English Monitoring Plan",
+    "sector": "ALL",
+    "content": "Every non-EU operator declaring actual emissions must maintain an English-language Monitoring Plan covering all 22 mandatory minimum elements: date/version, installation and processes, goods by CN code, production routes, non-CBAM goods, benchmarks, monitoring methodologies, calculation factors/sampling plan, source streams, mass-balance streams, measurement sources, PFCs, measurable heat, precursors, electricity, attribution, data flow, indirect emission evidence, imported electricity evidence, waste gases, CO2 capture/storage/use, and quality control with 6-year record retention."
+  },
+  {
+    "chunk_id": "EC-REG-2025-2083-H2-EEA-CARBON-PRICE",
+    "citation": "Reg (EU) 2025/2083 & IR (EU) 2026/2498 (De Minimis Exclusions, EEA & Carbon Price Guardrail)",
+    "topic": "Hydrogen/Electricity Excluded from 50t Exemption & Carbon Price Relief Guardrail",
+    "sector": "ALL",
+    "content": "Regulation (EU) 2025/2083 excludes Hydrogen (CN 28041000) and Electricity (CN 27160000) from the 50-tonne de minimis exemption—they carry CBAM liability from tonne 0.001. EEA states Norway (NO) and Iceland (IS) are accepted CBAM destination countries alongside EU-27. Under IR (EU) 2026/2498, third-country carbon price deductions (such as India CCTS) apply exclusively to verified actual emissions declarations and are blocked on default-value declarations."
+  },
+  {
+    "chunk_id": "UK-CBAM-2027-DIRECT-ONLY-HMRC",
+    "citation": "UK Finance Act / Autumn Budget 2025 & GOV.UK Sept 2026 UK CBAM Guidance",
+    "topic": "UK CBAM (1 Jan 2027): 5 Sectors, Direct Emissions Only & £50,000 Threshold",
+    "sector": "ALL",
+    "content": "UK CBAM commences 1 January 2027 covering Aluminium, Cement, Fertiliser, Hydrogen, and Iron & Steel (excluding electricity). Direct emissions only are in scope following removal of indirect emissions from 1 Jan 2027. Liability uses quarterly HMRC sector-specific tax rates (GBP/tCO2) rather than EU SEFA deduction, with a £50,000 rolling 12-month importer customs value threshold and relief for verified third-country carbon prices paid."
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "source": "HMRC UK CBAM Reference Tax Rates (Finance Act / UK Autumn Budget 2025 / GOV.UK Sept 2026 Update)",
+    "regime": "UK_CBAM",
+    "live_from": "2027-01-01",
+    "currency": "GBP",
+    "unit": "GBP/tCO2e",
+    "scope": "DIRECT_EMISSIONS_ONLY",
+    "importer_threshold_gbp_12m": "50000.00",
+    "covered_sectors": ["ALUMINIUM", "CEMENT", "FERTILISER", "HYDROGEN", "IRON_STEEL"],
+    "excluded_sectors": ["ELECTRICITY"],
+    "notes": "Seed rates mirror HMRC quarterly UK CBAM tax rates (UK ETS reference price less UK free allowance adjustment). Indirect emissions excluded from scope from 1 Jan 2027."
+  },
+  "fx_reference": {
+    "eur_to_gbp": "0.8400",
+    "inr_to_gbp": "0.0094",
+    "source_ref": "HMRC Reference FX Table (Seed 2027-Q1)"
+  },
+  "rates": [
+    {"period_key": "2027-Q1", "reporting_year": 2027, "sector": "IRON_STEEL", "uk_ets_ref_gbp_per_tco2": "52.00", "free_allowance_adj_pct": "0.7000", "effective_tax_rate_gbp_per_tco2": "15.60", "effective_from": "2027-01-01", "effective_to": "2027-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q1 — Steel)"},
+    {"period_key": "2027-Q1", "reporting_year": 2027, "sector": "ALUMINIUM", "uk_ets_ref_gbp_per_tco2": "52.00", "free_allowance_adj_pct": "0.7200", "effective_tax_rate_gbp_per_tco2": "14.56", "effective_from": "2027-01-01", "effective_to": "2027-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q1 — Aluminium)"},
+    {"period_key": "2027-Q1", "reporting_year": 2027, "sector": "CEMENT", "uk_ets_ref_gbp_per_tco2": "52.00", "free_allowance_adj_pct": "0.6800", "effective_tax_rate_gbp_per_tco2": "16.64", "effective_from": "2027-01-01", "effective_to": "2027-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q1 — Cement)"},
+    {"period_key": "2027-Q1", "reporting_year": 2027, "sector": "FERTILISER", "uk_ets_ref_gbp_per_tco2": "52.00", "free_allowance_adj_pct": "0.7400", "effective_tax_rate_gbp_per_tco2": "13.52", "effective_from": "2027-01-01", "effective_to": "2027-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q1 — Fertiliser)"},
+    {"period_key": "2027-Q1", "reporting_year": 2027, "sector": "HYDROGEN", "uk_ets_ref_gbp_per_tco2": "52.00", "free_allowance_adj_pct": "0.7500", "effective_tax_rate_gbp_per_tco2": "13.00", "effective_from": "2027-01-01", "effective_to": "2027-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q1 — Hydrogen)"},
+
+    {"period_key": "2027-Q2", "reporting_year": 2027, "sector": "IRON_STEEL", "uk_ets_ref_gbp_per_tco2": "54.00", "free_allowance_adj_pct": "0.7000", "effective_tax_rate_gbp_per_tco2": "16.20", "effective_from": "2027-04-01", "effective_to": "2027-06-30", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q2 — Steel)"},
+    {"period_key": "2027-Q2", "reporting_year": 2027, "sector": "ALUMINIUM", "uk_ets_ref_gbp_per_tco2": "54.00", "free_allowance_adj_pct": "0.7200", "effective_tax_rate_gbp_per_tco2": "15.12", "effective_from": "2027-04-01", "effective_to": "2027-06-30", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q2 — Aluminium)"},
+    {"period_key": "2027-Q2", "reporting_year": 2027, "sector": "CEMENT", "uk_ets_ref_gbp_per_tco2": "54.00", "free_allowance_adj_pct": "0.6800", "effective_tax_rate_gbp_per_tco2": "17.28", "effective_from": "2027-04-01", "effective_to": "2027-06-30", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q2 — Cement)"},
+    {"period_key": "2027-Q2", "reporting_year": 2027, "sector": "FERTILISER", "uk_ets_ref_gbp_per_tco2": "54.00", "free_allowance_adj_pct": "0.7400", "effective_tax_rate_gbp_per_tco2": "14.04", "effective_from": "2027-04-01", "effective_to": "2027-06-30", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q2 — Fertiliser)"},
+    {"period_key": "2027-Q2", "reporting_year": 2027, "sector": "HYDROGEN", "uk_ets_ref_gbp_per_tco2": "54.00", "free_allowance_adj_pct": "0.7500", "effective_tax_rate_gbp_per_tco2": "13.50", "effective_from": "2027-04-01", "effective_to": "2027-06-30", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2027-Q2 — Hydrogen)"},
+
+    {"period_key": "2028-Q1", "reporting_year": 2028, "sector": "IRON_STEEL", "uk_ets_ref_gbp_per_tco2": "58.00", "free_allowance_adj_pct": "0.6600", "effective_tax_rate_gbp_per_tco2": "19.72", "effective_from": "2028-01-01", "effective_to": "2028-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2028-Q1 — Steel)"},
+    {"period_key": "2028-Q1", "reporting_year": 2028, "sector": "ALUMINIUM", "uk_ets_ref_gbp_per_tco2": "58.00", "free_allowance_adj_pct": "0.6800", "effective_tax_rate_gbp_per_tco2": "18.56", "effective_from": "2028-01-01", "effective_to": "2028-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2028-Q1 — Aluminium)"},
+    {"period_key": "2028-Q1", "reporting_year": 2028, "sector": "CEMENT", "uk_ets_ref_gbp_per_tco2": "58.00", "free_allowance_adj_pct": "0.6400", "effective_tax_rate_gbp_per_tco2": "20.88", "effective_from": "2028-01-01", "effective_to": "2028-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2028-Q1 — Cement)"},
+    {"period_key": "2028-Q1", "reporting_year": 2028, "sector": "FERTILISER", "uk_ets_ref_gbp_per_tco2": "58.00", "free_allowance_adj_pct": "0.7000", "effective_tax_rate_gbp_per_tco2": "17.40", "effective_from": "2028-01-01", "effective_to": "2028-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2028-Q1 — Fertiliser)"},
+    {"period_key": "2028-Q1", "reporting_year": 2028, "sector": "HYDROGEN", "uk_ets_ref_gbp_per_tco2": "58.00", "free_allowance_adj_pct": "0.7100", "effective_tax_rate_gbp_per_tco2": "16.82", "effective_from": "2028-01-01", "effective_to": "2028-03-31", "source_ref": "HMRC UK CBAM Rate Notice (Seed 2028-Q1 — Hydrogen)"}
+  ]
+}

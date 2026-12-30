@@ -1,0 +1,67 @@
+{
+  "schema": "EU_CBAM_O3CI_OPERATOR_SUBMISSION_V1",
+  "generated_at_utc": "2026-12-30T09:34:48.845926+00:00",
+  "buyer_identities_included": false,
+  "operator_identity": {
+    "legal_name": "BharatForge Industrial Exports Pvt. Ltd.",
+    "installation_code": "INST-PUNE-CHAKAN-01",
+    "installation_name": "BharatForge Specialty Steel & Alloys Works (Chakan)",
+    "country_code": "IN",
+    "un_locode": "INPNQ",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "address": "Plot B-14, Chakan MIDC Phase II, Pune 410501, India",
+    "coordinates": {
+      "latitude": "18.7606",
+      "longitude": "73.8636"
+    }
+  },
+  "reporting_context": {
+    "run_code": "RUN-2026Q4-STEEL-7208",
+    "reporting_year": 2026,
+    "reporting_period": "2026-Q4",
+    "monitoring_plan_version": "v1.5",
+    "monitoring_plan_legal_basis": "IR (EU) 2025/2547 Art. 5(6) & Annex II A.5"
+  },
+  "production_process_and_goods": {
+    "cn_code": "72081000",
+    "product_name": "Flat-rolled products of iron or non-alloy steel, hot-rolled, in coils (HRC)",
+    "production_route": "DRI-EAF",
+    "system_boundary_ref": "Annex II / Section 5d (Flat Hot-Rolled Products)",
+    "indirect_in_scope": false,
+    "functional_unit": "t_net_saleable_product",
+    "verified_direct_see_tco2_per_t": "1.928609",
+    "informational_indirect_see_tco2_per_t": "0.526670",
+    "sefa_benchmark_actual_ref": "1.220000",
+    "sefa_benchmark_default_ref": "1.220000"
+  },
+  "assurance_manifest": {
+    "signoff_attestation_sha256": null,
+    "evidence_document_count": 6,
+    "evidence_sha256_digests": [
+      "03614efbe99343c4c53c2218e7840d5426bee52af9a888734a4462c139745d34",
+      "3e62fd78b61f997711afa80883fce753027d4bf1af796fde350a4022dc826258",
+      "69fff59d12adfec5550bc8e47d1ab87b5b23fb6b6218ba6b42fdcadb3f76059e",
+      "6ab2bdb34c540787ddaf5208a71a7027a6af34c8836fe04e76fe340c55f9fb52",
+      "746cc4773d0d244b9240ff413cfe01d500b0963b270dcd277324b3f0584a81b5",
+      "e95d56b98f14066ef14562ae0ec776b00f867b49b6e12a860d4a384966a20c72"
+    ],
+    "record_retention_years": 6,
+    "regulatory_citations": [
+      "Reg (EU) 2023/956",
+      "Reg (EU) 2025/2083",
+      "IR (EU) 2025/2546",
+      "IR (EU) 2025/2547",
+      "IR (EU) 2025/2620",
+      "IR (EU) 2025/2621",
+      "IR (EU) 2026/1740",
+      "IR (EU) 2026/2498"
+    ]
+  },
+  "submission_manifest": {
+    "filename": "O3CI_Operator_Submission_RUN-2026Q4-STEEL-7208.json",
+    "sha256": "5255d68cbe5faef308339571518ac438231276de747ef8e42b83ecb695576c15",
+    "byte_size": 2309,
+    "buyer_identities_included": false
+  }
+}

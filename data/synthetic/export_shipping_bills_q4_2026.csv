@@ -1,0 +1,5 @@
+shipping_bill_no,shipment_date,buyer_name,buyer_eori,buyer_country,buyer_email,itc_hs_code,quantity_mt,production_route
+SB-JNPT-2026-88410,28/10/2026,RheinMetallbau GmbH,DE123456789012,DE,cbam-desk@rheinmetallbau.example.de,72081010,650.00,DRI-EAF
+SB-JNPT-2026-89104,19/11/2026,Rotterdam Industrial Alloys BV,NL987654321098,NL,imports@rotterdam-alloys.example.nl,72081090,350.00,DRI-EAF
+SB-JNPT-2026-90211,04/12/2026,Nordic Extrusion AB,SE556677889900,SE,compliance@nordic-extrusion.example.se,76042190,120.00,SECONDARY_RECYCLED
+SB-JNPT-2026-91005,15/12/2026,Alpine MicroParts GmbH,AT1122334455,AT,logistics@alpine-microparts.example.at,76042190,32.00,SECONDARY_RECYCLED
